@@ -1,0 +1,11 @@
+ultralytics==8.0.20
+opencv-python
+numpy
+scipy
+filterpy
+matplotlib
+seaborn
+pandas
+tqdm
+torch
+scikit-learn
